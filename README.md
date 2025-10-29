@@ -26,4 +26,5 @@ Manual operations lead to errors, limited visibility into stock/sales, and slow 
 ## Tech Stack
 HTML, CSS, JavaScript, MySQL, PHP, MS Visio, Lucidchart
 
+[Back to my GitHub profile](https://github.com/SarahTabassum7)
 
